@@ -1,0 +1,23 @@
+QWidget { background: #101a26; color: #e6edf5; font-size: 14px; }
+QLabel#title { font-size: 22px; font-weight: 600; }
+QLabel#logo { font-size: 18px; font-weight: 700; color: #ffb454; padding: 14px 10px; }
+QLabel#muted { color: #93a4b8; }
+QLabel#banner { background: #5a2f1d; border-radius: 6px; padding: 8px; }
+QFrame#card { background: #182636; border-radius: 8px; }
+QFrame#card QLabel { background: transparent; }
+QLabel#cardValue { font-size: 26px; font-weight: 600; color: #ffb454; }
+QListWidget#menu { border: none; outline: none; font-size: 15px; }
+QListWidget#menu::item { padding: 11px 12px; border-radius: 6px; }
+QListWidget#menu::item:hover { background: #182636; }
+QListWidget#menu::item:selected { background: #24405e; color: #ffffff; }
+QLineEdit, QComboBox, QSpinBox {
+    background: #182636; border: 1px solid #33475e; border-radius: 6px; padding: 7px;
+}
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus { border-color: #ffb454; }
+QPushButton { background: #24405e; border: none; border-radius: 6px; padding: 8px 14px; }
+QPushButton:hover { background: #31547a; }
+QTableWidget {
+    background: #142030; alternate-background-color: #182636;
+    border: none; gridline-color: #22344a; selection-background-color: #31547a;
+}
+QHeaderView::section { background: #101a26; color: #93a4b8; border: none; padding: 8px; }
